@@ -1,0 +1,9 @@
+Project ID,Stage,Output File,Status,Submitted Date,Approval Date,Feedback/Revision Notes,Next Stage Authorized
+SAMPLE-001,Client Information Analysis,01-Client-Analysis.docx,Not Started,,,,No
+SAMPLE-001,Project Proposal,02-Project-Proposal.docx,Locked,,,,No
+SAMPLE-001,Table of Contents,03-Table-of-Contents.docx,Locked,,,,No
+SAMPLE-001,Manuscript Draft,04-Manuscript-Draft.docx,Locked,,,,No
+SAMPLE-001,Page-by-Page Design Guide,05-Page-by-Page-Design-Guide.docx,Locked,,,,No
+SAMPLE-001,Image and Reference Collection,Assets/,Waiting for User Assets,,,,No
+SAMPLE-001,Final Production,Final/,Locked,,,,No
+SAMPLE-001,Quality Assurance,QA-Report.docx,Locked,,,,No
