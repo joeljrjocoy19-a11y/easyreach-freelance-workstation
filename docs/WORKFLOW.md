@@ -1,53 +1,34 @@
 # End-to-End Workstation Workflow
 
 ## Stage 0 — Intake
-Collect the completed client questionnaire, brief, supporting documents, brand assets (if available), and requested deadline. Assign a project ID. Store private client data outside this public repository.
+Collect the client questionnaire, brief, supporting documents, brand assets, visual references (images, screenshots, sample files, or videos), and deadline. Assign a project ID. Store private client data outside this public repository.
 
 ## Stage 1 — Client Information Analysis
-Analyze:
-- Client/business background and industry
-- Primary service and exact purpose
-- Intended audience and user/buyer needs
-- Objectives, requested deliverables, format, length/page count
-- Required sections, tone, language, design direction
-- Source materials and evidence supplied
-- Missing, unclear, inconsistent, or conflicting information
-- Assumptions, risks, dependencies, complexity, and deadline feasibility
-- Scope overlap and optional add-ons
-
-Output: analysis report and a list of questions requiring clarification. Do not draft a proposal while essential information is unresolved.
+Analyze business context, primary service, objective, audience, deliverables, format, length, tone, source evidence, missing/conflicting information, assumptions, risks, complexity, deadline feasibility, and scope overlap. Separate confirmed facts from assumptions. Ask clarification questions for essential gaps.
 
 ## Stage 2 — Project Proposal
-Prepare scope, objectives, deliverables, exclusions, timeline, client responsibilities, milestones, revision policy, price/payment terms (only when provided/approved), and acceptance criteria.
-
-**Approval gate:** stop and wait for explicit approval. Record status and date. Do not proceed on silence or ambiguous feedback.
+Define objectives, deliverables, exclusions, scope boundaries, timeline, client responsibilities, revisions, acceptance criteria, and approved price/payment terms. Stop for explicit approval.
 
 ## Stage 3 — Table of Contents
-Prepare a logical, audience-centered structure with section purpose, subsections, and estimated page/word allocation when appropriate.
-
-**Approval gate:** stop and wait for explicit approval before manuscript drafting.
+Create an audience-centered structure and page/word allocation where appropriate. Stop for explicit approval.
 
 ## Stage 4 — Manuscript Draft
-Write the full content according to the approved proposal and TOC. Identify claims that require verification and use placeholders for missing client facts—never invent company facts, metrics, testimonials, legal claims, or financial figures.
-
-**Approval gate:** stop and wait for explicit approval before design planning.
+Draft from approved source materials. Never invent business facts, metrics, testimonials, legal claims, or financial figures. Mark missing information clearly. Stop for explicit approval.
 
 ## Stage 5 — Page-by-Page Design Guide
-For every page/slide, specify purpose, content, hierarchy, layout, visual direction, image needs, charts/tables, callouts, and continuity notes. Include exact image/reference requirements and mark assets as pending when not supplied.
+Specify each page/slide purpose, approved content, hierarchy, layout, typography, colors, image needs, charts/tables/diagrams, spacing, accessibility, and asset status. Stop for approval and asset collection.
 
-**Approval gate:** stop. Request the user/client to provide images, logo, brand guidelines, visual references, and other required assets. Do not create the final designed file until assets are received and the design guide is approved.
+## Stage 6 — Visual Design & Reference Intelligence
+For DOCX, PDF, PPTX, and XLSX projects, support three modes: Reference-Based (analyze and reproduce/adapt user references), AI-Recommended (recommend suitable visuals based on approved content), and Hybrid (combine both). Clarify exact reproduction vs adaptation vs inspiration when unclear. Map every reference/recommendation to a page, slide, or worksheet. Specify layout, visual, source, style, color, typography, placement, dimensions, rationale, asset status, and implementation notes. Use charts only when supported by data. Preserve approved content. Present the visual plan and wait for explicit approval.
 
-## Stage 6 — Final Production
-Only after approval and asset receipt: create the requested final format, use approved content and assets, and document any substitutions. If assets are missing, ask before using substitutes.
+## Stage 7 — PowerPoint Visual Enhancement (PPTX only)
+For approved PPTX projects, plan transitions, object animations, triggers, timing, and effects. Preserve approved text, slide order, names, figures, tables, and terminology. Wait for explicit approval.
 
-## Stage 7 — Quality Assurance
-Inspect the actual exported file, render pages/slides where possible, compare against the approved source of truth, and check completeness, factual accuracy, calculations, consistency, language, layout, accessibility, placeholders, and format-specific requirements.
+## Stage 8 — Final Production
+Generate actual requested editable DOCX, readable/navigable PDF, PPTX, and/or functional XLSX files. Follow the approved manuscript, visual plan, references, assets, and format-specific requirements. Do not substitute missing assets without permission. Record deviations.
 
-Report findings in this table:
-| No. | Page/slide/cell | Issue | Severity (Critical/Major/Minor) | Suggested fix |
-|---|---|---|---|---|
+## Stage 9 — Quality Assurance
+Render and inspect actual files. Compare with approved content and visual references. Check completeness, accuracy/recalculation, consistency, language, layout, accessibility, placeholders, links, formulas, animations, and format integrity. Report No. | Page/slide/cell | Issue | Severity (Critical/Major/Minor) | Suggested fix, limitations, and verdict PASS / PASS WITH NOTES / FAIL. Report findings before editing.
 
-Include limitations and verdict: PASS, PASS WITH NOTES, or FAIL. Do not silently alter the file before reporting findings unless authorized.
-
-## Approval language
-Accept only a clear instruction such as “Approved”, “I approve this stage”, or a specific approved revision. If the user requests changes, revise the current stage and resubmit it for approval. Approval of one stage does not approve later stages.
+## Approval rule
+Only clear approval unlocks the next stage. Requests for changes return the current stage to revision; approval of one stage does not approve later stages.
