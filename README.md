@@ -6,6 +6,7 @@ A structured, approval-gated workflow for delivering professional freelance busi
 - Client intake analyzer and Google Sheets-ready client/project tracker.
 - Service scope separation to prevent overlapping or unapproved deliverables.
 - Master prompts for Project Proposal, Table of Contents, Manuscript Draft, and Page-by-Page Design Guide.
+- Optional PowerPoint Visual Enhancement & Animation stage for approved PPTX projects, with a strict content lock and separate approval gate.
 - Separate Word (.docx) outputs for each approved stage.
 - Explicit approval gates: no next stage starts until the current stage is approved.
 - Image/reference collection pause after the Design Guide.
@@ -18,8 +19,10 @@ A structured, approval-gated workflow for delivering professional freelance busi
 4. Create the Table of Contents as a separate Word document. **Pause for approval.**
 5. Create the Manuscript Draft as a separate Word document. **Pause for approval.**
 6. Create the Page-by-Page Design Guide as a separate Word document. **Pause for approval.**
-7. Stop and request images, logos, brand assets, and visual references.
-8. Produce the final file only after approval and asset review, then run QA.
+7. Collect required images, logos, brand assets, and visual references.
+8. For approved PPTX projects only, create the PowerPoint Visual Enhancement & Animation Guide. Preserve the approved manuscript and slide order. **Pause for approval.**
+9. Generate the actual requested deliverables after all applicable approvals.
+10. Render and inspect the actual files, correct issues, and complete QA.
 
 ## Quick start
 - Import `templates/CLIENT_INFORMATION_ANALYZER.csv` and `templates/PROJECT_APPROVAL_TRACKER.csv` into Google Sheets as separate tabs.
