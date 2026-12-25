@@ -43,3 +43,7 @@ This is a public repository. Never commit real client names, email addresses, ph
 5. Business Plan
 
 Presentations, ebooks, guides, and visual assets must be explicitly scoped and approved when they extend beyond the primary service.
+
+
+## Interactive app
+The browser-based workstation is available in [`index.html`](./index.html). See [`docs/APP_GUIDE.md`](./docs/APP_GUIDE.md) for setup and limitations. To publish it, enable GitHub Pages in Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The app is a local browser prototype, not a secure client portal or live Google Sheets/AI integration.
