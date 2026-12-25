@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.docx
+*.pdf
+client-data/
+private-client-files/
+.DS_Store
