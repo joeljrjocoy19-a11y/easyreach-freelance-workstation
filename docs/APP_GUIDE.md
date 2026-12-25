@@ -5,8 +5,8 @@ Open the GitHub Pages site after enabling Pages in repository Settings → Pages
 ## Features
 - Client intake form and scope-review fields.
 - Project list and project selection.
-- Stage editor for analysis, proposal, TOC, manuscript, design guide, and QA.
-- Approval lock: stage N+1 is unavailable until stage N is submitted and explicitly approved.
+- Stage editor for analysis, proposal, TOC, manuscript, design guide, final production notes, and QA.
+- Approval lock: stage N+1 is unavailable until stage N is submitted and explicitly approved. Final production also remains locked until the design guide is approved and assets are marked as received; QA remains locked until production notes are approved.
 - Word (.docx) export per stage using the docx browser library (requires internet access to load the library).
 - CSV exports for projects and approvals; JSON backup/restore.
 - Prompts and resource library.
