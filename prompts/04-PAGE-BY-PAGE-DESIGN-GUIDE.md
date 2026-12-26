@@ -20,3 +20,7 @@ Do not invent or source brand assets without permission. Clearly list every miss
 Save as a separate editable Word document named `05-Page-by-Page-Design-Guide.docx`.
 
 **MANDATORY STOP:** After delivering this guide, ask the user to upload the required images, logo, brand assets, and visual references. Do not create or export the final designed deliverable until the user supplies the assets and explicitly approves the guide.
+
+
+## Reference and content-protection handoff
+The design guide must distinguish content requirements from visual instructions. Mark every image/reference as visual-only unless the client explicitly confirms it as an approved factual source. Include a reference register (reference ID/filename, target page/slide, reproduce/adapt/inspiration, visual traits to use, sample text/data to exclude, and status). Never let a reference image change approved manuscript wording, figures, names, procedures, or scope. At the end, request the user to upload the required images and references in the working conversation and identify the project and intended page for each. The workstation checkbox records receipt status only; it does not upload or store files.
