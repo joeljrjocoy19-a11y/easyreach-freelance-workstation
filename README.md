@@ -7,6 +7,7 @@ A structured, approval-gated workflow for delivering professional freelance busi
 - Service scope separation to prevent overlapping or unapproved deliverables.
 - Master prompts for Proposal, TOC, Manuscript, and Page-by-Page Design Guide.
 - Shared **Visual Design & Reference Intelligence** stage for DOCX, PDF, PPTX, and XLSX.
+- Mandatory visual-reference isolation and approved-content lock: references guide appearance, not project facts or manuscript wording.
 - Three visual modes: Reference-Based Design, AI-Recommended Visuals, and Hybrid Design.
 - Optional PowerPoint Visual Enhancement & Animation stage for approved PPTX projects, with a strict content lock.
 - Approval gates, asset collection, actual-file QA, and a basic local DOCX generator.
