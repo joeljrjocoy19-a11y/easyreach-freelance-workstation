@@ -1,0 +1,34 @@
+name: Spreadsheet and package engine checks
+on:
+  push:
+    paths:
+      - "scripts/generate_xlsx.py"
+      - "scripts/qa_xlsx.py"
+      - "scripts/package_deliverables.py"
+      - "scripts/qa_zip.py"
+      - "samples/workbook-sample.json"
+      - "requirements.txt"
+      - ".github/workflows/spreadsheet-package-engine.yml"
+  pull_request:
+    paths:
+      - "scripts/generate_xlsx.py"
+      - "scripts/qa_xlsx.py"
+      - "scripts/package_deliverables.py"
+      - "scripts/qa_zip.py"
+      - "samples/workbook-sample.json"
+      - "requirements.txt"
+      - ".github/workflows/spreadsheet-package-engine.yml"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m py_compile scripts/generate_xlsx.py scripts/qa_xlsx.py scripts/package_deliverables.py scripts/qa_zip.py
+      - run: mkdir -p output && python scripts/generate_xlsx.py samples/workbook-sample.json output/sample.xlsx
+      - run: python scripts/qa_xlsx.py output/sample.xlsx
+      - run: python scripts/package_deliverables.py output/sample-delivery.zip output/sample.xlsx --label "CI sample package"
+      - run: python scripts/qa_zip.py output/sample-delivery.zip

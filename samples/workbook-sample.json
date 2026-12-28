@@ -1,0 +1,85 @@
+{
+  "title": "Illustrative Project Tracker",
+  "subject": "Sample workbook structure",
+  "description": "All sample values are fictional and for testing only.",
+  "sheets": [
+    {
+      "name": "Task Tracker",
+      "headers": [
+        "Task ID",
+        "Task",
+        "Owner",
+        "Status",
+        "Budget (USD)"
+      ],
+      "rows": [
+        [
+          "T-001",
+          "Prepare project brief",
+          "Project Lead",
+          "In Progress",
+          250
+        ],
+        [
+          "T-002",
+          "Review draft",
+          "Editor",
+          "Not Started",
+          100
+        ],
+        [
+          "T-003",
+          "Complete QA",
+          "QA Reviewer",
+          "Complete",
+          75
+        ]
+      ],
+      "freeze_panes": "A2",
+      "validations": [
+        {
+          "column": 4,
+          "formula": "\"Not Started,In Progress,Complete\"",
+          "start_row": 2,
+          "end_row": 100
+        }
+      ],
+      "conditional_formatting": [
+        {
+          "column": 5,
+          "operator": "greaterThan",
+          "value": "200",
+          "fill": "E2F0D9"
+        }
+      ],
+      "charts": [
+        {
+          "type": "bar",
+          "title": "Illustrative Task Budget",
+          "data_column": 5,
+          "categories_column": 2,
+          "min_row": 1,
+          "max_row": 4,
+          "anchor": "G2"
+        }
+      ]
+    },
+    {
+      "name": "Summary",
+      "headers": [
+        "Metric",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Total Budget",
+          "=SUM('Task Tracker'!E2:E4)"
+        ],
+        [
+          "Task Count",
+          "=COUNTA('Task Tracker'!A2:A4)"
+        ]
+      ]
+    }
+  ]
+}
