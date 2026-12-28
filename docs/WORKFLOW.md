@@ -25,6 +25,7 @@ For DOCX, PDF, PPTX, and XLSX projects, support three modes: Reference-Based (an
 For approved PPTX projects, plan transitions, object animations, triggers, timing, and effects. Preserve approved text, slide order, names, figures, tables, and terminology. Wait for explicit approval.
 
 ## Stage 8 — Final Production
+Use the output router to confirm requested formats. For DOCX, use `scripts/generate_docx.py`; for PDF, use `scripts/generate_pdf.py`. Run `scripts/qa_documents.py` on generated files. Use only approved manuscript content and design instructions. The current generators support a defined Markdown subset; complex page layouts, images, and charts still require separate design implementation and visual inspection.
 Generate actual requested editable DOCX, readable/navigable PDF, PPTX, and/or functional XLSX files. Follow the approved manuscript, visual plan, references, assets, and format-specific requirements. Do not substitute missing assets without permission. Record deviations.
 
 ## Stage 9 — Quality Assurance

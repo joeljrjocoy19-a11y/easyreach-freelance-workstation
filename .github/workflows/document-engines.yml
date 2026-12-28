@@ -1,0 +1,30 @@
+name: Document engine checks
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "requirements.txt"
+      - "samples/**"
+      - ".github/workflows/document-engines.yml"
+  push:
+    branches: ["feature/docx-pdf-production"]
+jobs:
+  generate-and-inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install document dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Compile Python scripts
+        run: python -m compileall -q scripts
+      - name: Generate editable Word file
+        run: python scripts/generate_docx.py samples/document-engine-sample.md /tmp/easyreach-sample.docx --title "EasyReach Sample Deliverable"
+      - name: Generate PDF file
+        run: python scripts/generate_pdf.py samples/document-engine-sample.md /tmp/easyreach-sample.pdf --title "EasyReach Sample Deliverable" --page-size A4
+      - name: Run structural QA
+        run: python scripts/qa_documents.py /tmp/easyreach-sample.docx /tmp/easyreach-sample.pdf

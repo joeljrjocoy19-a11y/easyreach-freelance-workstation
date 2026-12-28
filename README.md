@@ -51,3 +51,13 @@ The workstation now includes an Output Router view for selecting and recording r
 - Claude execution prompt: `prompts/10-Universal-Output-Router.md`
 
 **Scope of this stage:** this is a format-selection and workflow-planning feature. It does not yet generate these file formats or connect to external design/publishing platforms. Dedicated production engines and authorized integrations are later stages. Existing localStorage behavior remains unchanged; project data is not synced between devices.
+
+## DOCX and PDF Production Engine (Stage 3)
+- Generate editable Word documents from approved Markdown-like manuscript content using `scripts/generate_docx.py`.
+- Generate formatted A4 or Letter PDFs using ReportLab Platypus with `scripts/generate_pdf.py`.
+- Run structural checks with `scripts/qa_documents.py`.
+- Install dependencies with `pip install -r requirements.txt`.
+- Test using `samples/document-engine-sample.md`.
+- GitHub Actions runs Python compilation, sample DOCX/PDF generation, and structural QA for this stage.
+
+See `docs/DOCX_PDF_PRODUCTION.md` for commands, supported Markdown, limitations, and QA expectations. Structural QA does not replace rendered-page visual inspection or content review.
