@@ -1,0 +1,28 @@
+name: Presentation engine checks
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "requirements.txt"
+      - "samples/**"
+      - ".github/workflows/presentation-engine.yml"
+  push:
+    branches: ["feature/pptx-production-engine"]
+jobs:
+  generate-and-inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install document and presentation dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Compile Python scripts
+        run: python -m compileall -q scripts
+      - name: Generate sample editable PPTX
+        run: python scripts/generate_pptx.py samples/presentation-sample.json /tmp/easyreach-presentation.pptx --theme navy
+      - name: Run PowerPoint structural QA
+        run: python scripts/qa_pptx.py /tmp/easyreach-presentation.pptx

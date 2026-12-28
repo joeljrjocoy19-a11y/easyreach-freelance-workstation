@@ -1,0 +1,87 @@
+{
+  "title": "EasyReach Digital Studio",
+  "subtitle": "Business Documentation & Professional Materials",
+  "author": "EasyReach Digital Studio",
+  "slides": [
+    {
+      "type": "title",
+      "title": "EasyReach Digital Studio",
+      "subtitle": "Turning Business Ideas into Structured Professional Solutions"
+    },
+    {
+      "type": "content",
+      "title": "What We Do",
+      "body": "We help entrepreneurs and organizations organize, communicate, and present business information.",
+      "bullets": [
+        "Business documentation",
+        "Customer experience materials",
+        "Operations manuals",
+        "Company profiles and business plans"
+      ]
+    },
+    {
+      "type": "two_column",
+      "title": "Our Approach",
+      "left_title": "AI-assisted research",
+      "left": [
+        "Organize source information",
+        "Support data and research",
+        "Improve productivity"
+      ],
+      "right_title": "Human-led delivery",
+      "right": [
+        "Review and edit content",
+        "Apply client requirements",
+        "Design and quality-check deliverables"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Deliverable Formats",
+      "headers": [
+        "Format",
+        "Use"
+      ],
+      "rows": [
+        [
+          "DOCX",
+          "Editable document"
+        ],
+        [
+          "PDF",
+          "Shareable final document"
+        ],
+        [
+          "PPTX",
+          "Editable slide presentation"
+        ]
+      ]
+    },
+    {
+      "type": "chart",
+      "title": "Illustrative Project Mix",
+      "chart_type": "column",
+      "categories": [
+        "Documents",
+        "Profiles",
+        "Presentations"
+      ],
+      "series": [
+        {
+          "name": "Sample projects",
+          "values": [
+            8,
+            5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "title": "Our Commitment",
+      "quote": "Clear information. Structured solutions. Professional presentation.",
+      "attribution": "EasyReach Digital Studio"
+    }
+  ]
+}
