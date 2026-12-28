@@ -1,0 +1,28 @@
+name: Interactive presentation handoff checks
+on:
+  push:
+    paths:
+      - "modules/interactive-brief-export.js"
+      - "index.html"
+      - "docs/INTERACTIVE_PRESENTATION_HANDOFF.md"
+      - "prompts/13-Universal-Interactive-Presentation-Production.md"
+      - ".github/workflows/interactive-brief-checks.yml"
+  pull_request:
+    paths:
+      - "modules/interactive-brief-export.js"
+      - "index.html"
+      - "docs/INTERACTIVE_PRESENTATION_HANDOFF.md"
+      - "prompts/13-Universal-Interactive-Presentation-Production.md"
+      - ".github/workflows/interactive-brief-checks.yml"
+jobs:
+  syntax-and-wiring:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --check modules/interactive-brief-export.js
+      - run: grep -q 'modules/interactive-brief-export.js' index.html
+      - run: test -s docs/INTERACTIVE_PRESENTATION_HANDOFF.md
+      - run: test -s prompts/13-Universal-Interactive-Presentation-Production.md

@@ -81,3 +81,12 @@ See `docs/PPTX_PRODUCTION.md` and `prompts/11-Universal-PPTX-Production.md`. The
 - See docs/XLSX_ZIP_PRODUCTION.md and prompts/12-Universal-XLSX-and-ZIP-Production.md.
 
 Formula caveat: the workbook generator stores whitelisted formulas but does not calculate them. Recalculate and verify formula results in Excel or LibreOffice. Structural QA does not replace visual review, business logic validation, or final archive inspection.
+
+## Interactive Presentation Handoff (Stage 6)
+- Adds an **Interactive Brief** sidebar view that selects an existing project and exports a Figma/Genially handoff brief as JSON or Markdown.
+- Excludes client email addresses, phone numbers, and internal approval records from the exported brief.
+- Use the brief with an authorized Figma workflow or in the Genially editor; verify the actual platform project and share URL before marking complete.
+- Figma prototype, Genially presentation, and editable PPTX remain separate deliverables.
+- See docs/INTERACTIVE_PRESENTATION_HANDOFF.md and prompts/13-Universal-Interactive-Presentation-Production.md.
+
+Important: this stage provides local handoff export, not a direct Figma/Genially API connection or automated publishing. GitHub Pages remains a static client-side app; credentials must never be placed in browser JavaScript or this public repository.
