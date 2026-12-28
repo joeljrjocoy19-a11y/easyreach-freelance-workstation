@@ -42,3 +42,12 @@ Business Documentation; Customer Experience Materials; Business Operations Manua
 
 ## Interactive app
 The browser-based workstation is available in index.html. It is a client-side prototype, not a secure client portal or live Google Sheets/AI integration.
+
+## Universal Output Router (Stage 2)
+The workstation now includes an Output Router view for selecting and recording requested deliverables per project: DOCX, PDF, PPTX, XLSX, ZIP, Figma, Genially, and Website. It can suggest formats from the existing project brief, lets the user confirm the selection, stores the output plan in that project's existing browser-local record, and provides routing self-tests.
+
+- Implementation: `modules/output-router.js`
+- Routing rules and limitations: `docs/OUTPUT_ROUTER.md`
+- Claude execution prompt: `prompts/10-Universal-Output-Router.md`
+
+**Scope of this stage:** this is a format-selection and workflow-planning feature. It does not yet generate these file formats or connect to external design/publishing platforms. Dedicated production engines and authorized integrations are later stages. Existing localStorage behavior remains unchanged; project data is not synced between devices.
