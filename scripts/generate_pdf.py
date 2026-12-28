@@ -46,7 +46,8 @@ def make_styles():
     base.add(ParagraphStyle(name="ERH3", parent=base["Heading3"], fontName="Helvetica-Bold", fontSize=10.5, leading=14, textColor=colors.HexColor("#45516A"), spaceBefore=8, spaceAfter=4, keepWithNext=True))
     base.add(ParagraphStyle(name="ERBody", parent=base["BodyText"], fontName="Helvetica", fontSize=9.5, leading=14, textColor=colors.HexColor("#232D3E"), spaceAfter=6, splitLongWords=1))
     base.add(ParagraphStyle(name="ERQuote", parent=base["BodyText"], fontName="Helvetica-Oblique", fontSize=9, leading=13, textColor=colors.HexColor("#58657D"), leftIndent=12, borderColor=colors.HexColor("#D9E1F0"), borderWidth=1, borderPadding=7, spaceBefore=4, spaceAfter=8))
-    base.add(ParagraphStyle(name="ERHeader", parent=base["Normal"], fontName="Helvetica", fontSize=7.5, textColor=colors.HexColor("#68738A"), alignment=TA_CENTER))
+    base.add(ParagraphStyle(name="ERTableHeader", parent=base["BodyText"], fontName="Helvetica-Bold", fontSize=8, leading=11, textColor=colors.white))
+    base.add(ParagraphStyle(name="ERTableCell", parent=base["BodyText"], fontName="Helvetica", fontSize=8, leading=11, textColor=colors.HexColor("#232D3E")))
     return base
 
 def footer(canvas, doc, title):
@@ -78,7 +79,7 @@ def build_pdf(source: Path, target: Path, title: str | None, author: str | None,
             rows, i = read_table(content, i)
             if rows:
                 cols = max(len(row) for row in rows)
-                normalized = [row + [""]*(cols-len(row)) for row in rows]
+                normalized = [[Paragraph(cell, styles["ERTableHeader"] if ri == 0 else styles["ERTableCell"]) for cell in (row + [""]*(cols-len(row)))] for ri, row in enumerate(rows)]
                 table = Table(normalized, repeatRows=1, hAlign="LEFT")
                 table.setStyle(TableStyle([
                     ("BACKGROUND",(0,0),(-1,0),colors.HexColor("#17243C")),
