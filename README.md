@@ -61,3 +61,13 @@ The workstation now includes an Output Router view for selecting and recording r
 - GitHub Actions runs Python compilation, sample DOCX/PDF generation, and structural QA for this stage.
 
 See `docs/DOCX_PDF_PRODUCTION.md` for commands, supported Markdown, limitations, and QA expectations. Structural QA does not replace rendered-page visual inspection or content review.
+
+## Editable PowerPoint Production Engine (Stage 4)
+- Generate actual editable `.pptx` files from a structured JSON slide manifest with `scripts/generate_pptx.py`.
+- Supported slide types: title, section divider, content, two-column, quote, native editable table, native editable chart (column/bar/line/pie), and embedded image.
+- Includes four visual themes: navy, red, green, and purple.
+- Run structural QA with `scripts/qa_pptx.py`.
+- Install `python-pptx` through `pip install -r requirements.txt`.
+- Test using `samples/presentation-sample.json`; GitHub Actions compiles scripts, generates a sample deck, and runs structural QA.
+
+See `docs/PPTX_PRODUCTION.md` and `prompts/11-Universal-PPTX-Production.md`. The generator does not create native PowerPoint animations or transitions. Apply motion separately in a presentation editor and inspect rendered slides before delivery. Website-style presentations remain separate Figma/Genially/web deliverables.
