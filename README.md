@@ -71,3 +71,13 @@ See `docs/DOCX_PDF_PRODUCTION.md` for commands, supported Markdown, limitations,
 - Test using `samples/presentation-sample.json`; GitHub Actions compiles scripts, generates a sample deck, and runs structural QA.
 
 See `docs/PPTX_PRODUCTION.md` and `prompts/11-Universal-PPTX-Production.md`. The generator does not create native PowerPoint animations or transitions. Apply motion separately in a presentation editor and inspect rendered slides before delivery. Website-style presentations remain separate Figma/Genially/web deliverables.
+
+
+## Editable Spreadsheet and ZIP Production Engine (Stage 5)
+- Generate editable Excel workbooks from a structured JSON manifest using scripts/generate_xlsx.py.
+- Supports multiple worksheets, formatted headers, tables/filters, freeze panes, data validation, conditional formatting, and native bar/line/pie charts.
+- Run structural checks with scripts/qa_xlsx.py.
+- Package approved final files into a ZIP with a delivery README and SHA-256 manifest using scripts/package_deliverables.py; validate archive integrity with scripts/qa_zip.py.
+- See docs/XLSX_ZIP_PRODUCTION.md and prompts/12-Universal-XLSX-and-ZIP-Production.md.
+
+Formula caveat: the workbook generator stores whitelisted formulas but does not calculate them. Recalculate and verify formula results in Excel or LibreOffice. Structural QA does not replace visual review, business logic validation, or final archive inspection.
