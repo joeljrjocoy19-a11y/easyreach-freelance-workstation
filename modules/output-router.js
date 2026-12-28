@@ -35,14 +35,14 @@
   const inferFormats = project => {
     const text = [project?.format, project?.deliverables].filter(Boolean).join(" ").toLowerCase();
     const found = [];
-    if (/\\b(word|docx|microsoft word)\\b/.test(text)) found.push("DOCX");
-    if (/\\b(pdf)\\b/.test(text)) found.push("PDF");
-    if (/\\b(pptx|powerpoint|power point|slide deck|slides|presentation)\\b/.test(text)) found.push("PPTX");
-    if (/\\b(xlsx|excel|spreadsheet|workbook)\\b/.test(text)) found.push("XLSX");
-    if (/\\b(zip|compressed package)\\b/.test(text)) found.push("ZIP");
-    if (/\\b(figma|prototype)\\b/.test(text)) found.push("FIGMA");
-    if (/\\b(genially)\\b/.test(text)) found.push("GENIALLY");
-    if (/\\b(website|web site|webpage|web page)\\b/.test(text)) found.push("WEBSITE");
+    if (/\b(word|docx|microsoft word)\b/.test(text)) found.push("DOCX");
+    if (/\b(pdf)\b/.test(text)) found.push("PDF");
+    if (/\b(pptx|powerpoint|power point|slide deck|slides|presentation)\b/.test(text)) found.push("PPTX");
+    if (/\b(xlsx|excel|spreadsheet|workbook)\b/.test(text)) found.push("XLSX");
+    if (/\b(zip|compressed package)\b/.test(text)) found.push("ZIP");
+    if (/\b(figma|prototype)\b/.test(text)) found.push("FIGMA");
+    if (/\b(genially)\b/.test(text)) found.push("GENIALLY");
+    if (/\b(website|web site|webpage|web page)\b/.test(text)) found.push("WEBSITE");
     return [...new Set(found)];
   };
   const routePlan = formats => {
