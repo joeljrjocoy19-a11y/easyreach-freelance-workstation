@@ -90,3 +90,19 @@ Formula caveat: the workbook generator stores whitelisted formulas but does not 
 - See docs/INTERACTIVE_PRESENTATION_HANDOFF.md and prompts/13-Universal-Interactive-Presentation-Production.md.
 
 Important: this stage provides local handoff export, not a direct Figma/Genially API connection or automated publishing. GitHub Pages remains a static client-side app; credentials must never be placed in browser JavaScript or this public repository.
+
+
+## Creative Presentation & Advertising Design Engine
+The existing Visual Design & Reference Intelligence stage now includes project-specific creative direction controls. Choose one primary style and optional supporting styles:
+- Cinematic Storyboard Ads
+- Creative Collage Ads
+- Presentation & Client Pitch Deck
+- Carousel Ads
+- Complete Multi-Image Ad Campaign
+- Optional: Minimalist Editorial, Luxury Premium, Corporate Professional, Infographic, and 3D Isometric
+
+The visual stage records output dimensions, target audience, creative tone, campaign objective, requested assets, and secondary styles in the existing project record using browser-local storage. These settings guide the approved design plan and do not bypass approval gates.
+
+Use `prompts/14-CREATIVE-PRESENTATION-AND-ADVERTISING-DESIGN-ENGINE.md` for the full creative brief, composition rules, output distinctions, and QA requirements.
+
+Capability boundary: the selector and prompt module do not themselves generate images, connect an AI model, or publish campaigns. Actual asset creation requires configured design/image tools or a manual production workflow. Existing PPTX generation remains editable but does not automatically create native animations or advanced image-campaign layouts.
